@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"iostream": "cpp",
+			"future": "cpp",
+			"system_error": "cpp",
+			"regex": "cpp",
+			"ostream": "cpp",
+			"chrono": "cpp",
+			"text_encoding": "cpp",
+			"typeindex": "cpp",
+			"typeinfo": "cpp",
+			"*.tcc": "cpp",
+			"limits": "cpp"
+		}
+	}
+}
